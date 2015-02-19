@@ -1,5 +1,3 @@
-# ZIP File Format
-
 ##### File format specifications
 
   * [APPNOTE.TXT - .ZIP File Format Specification](https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT) (PKWARE)
